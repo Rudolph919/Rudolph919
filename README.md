@@ -26,5 +26,6 @@ Full-stack engineer — **Laravel** & **.NET**, multi-tenant APIs, workflows, an
 - Multi-tenant SaaS APIs (isolation, auth, stable contracts)
 - Middleware and platform limits (rate limiting, early rejection)
 - Workflow and data integrity (approvals, audit, ingestion, recovery)
+- Legacy rescue and modernization — incremental migration, safer data and workflow cutovers, Laravel/.NET upgrades without big-bang rewrites
 
 Most public repos are **MIT** licensed with README setup and tests where noted.
