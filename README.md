@@ -15,7 +15,7 @@ Full-stack engineer — **Laravel** & **.NET**, multi-tenant APIs, workflows, an
 | [TenantCore](https://github.com/Rudolph919/TenantCore) | Laravel, Sanctum | API-first multi-tenant backend — isolation, versioned API, token auth |
 | [ClearChange](https://github.com/Rudolph919/ClearChange) | Laravel, Vue | Change-request workflow — approve, audit, queues, retries |
 | [DataIngest](https://github.com/Rudolph919/DataIngest) | Laravel, Vue | Event ingestion — API + CSV/Excel import, chunked jobs, dashboard |
-| [IntervalState](https://github.com/Rudolph919/IntervalState) | Laravel, Livewire | Deterministic interval / HIIT timer engine |
+| [IntervalState](https://github.com/Rudolph919/IntervalState) | Laravel, Vue | Deterministic interval / HIIT timer engine |
 
 **Earlier learning projects:** [laravel-user-crud](https://github.com/Rudolph919/laravel-user-crud) · [property-listings](https://github.com/Rudolph919/property-listings) (Laravel TALL)
 
