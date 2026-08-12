@@ -19,10 +19,6 @@ Full-stack engineer — **Laravel**, **.NET** & **Spring Boot**; multi-tenant AP
 
 **Same service, three stacks:** [Laravel](https://github.com/Rudolph919/saas-rate-limiter-laravel) → [ASP.NET Core](https://github.com/Rudolph919/saas-rate-limiter-aspnet) → [Spring Boot](https://github.com/Rudolph919/saas-rate-limiter-spring). Identical HTTP contract and test scenarios; each port adapts to its runtime's concurrency and request-lifetime model rather than translating line by line.
 
-**Other showcase:** [IntervalState](https://github.com/Rudolph919/IntervalState) (Laravel, Vue — interval / HIIT timer)
-
-**Earlier learning projects:** [laravel-user-crud](https://github.com/Rudolph919/laravel-user-crud) · [property-listings](https://github.com/Rudolph919/property-listings) (Laravel TALL)
-
 ---
 
 ## Focus areas
